@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 # Accountability Platform
 
 An AI-assisted, human-powered accountability platform
