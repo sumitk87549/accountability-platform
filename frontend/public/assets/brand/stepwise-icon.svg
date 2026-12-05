@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Stepwise icon">
+  <!-- ascending pathway -->
+  <path d="M4 43 C 15 42, 29 33, 44 10" fill="none" stroke="#DB6B27" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- progress dot: the goal -->
+  <circle cx="44" cy="10" r="2.6" fill="#DB6B27"/>
+  <!-- ascending steps -->
+  <rect x="8" y="32" width="10" height="8" rx="2.5" fill="#2563EB"/>
+  <rect x="20" y="24" width="10" height="16" rx="2.5" fill="#2563EB"/>
+  <rect x="32" y="16" width="10" height="24" rx="2.5" fill="#2563EB"/>
+</svg>

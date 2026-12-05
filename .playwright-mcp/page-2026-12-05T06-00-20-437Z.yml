@@ -1,0 +1,165 @@
+- generic:
+  - generic [aria-hidden]:
+    - complementary:
+      - generic:
+        - link:
+          - /url: /dashboard
+          - text: STEPWISE
+      - generic:
+        - navigation:
+          - link:
+            - /url: /dashboard
+            - text: Dashboard
+          - link:
+            - /url: /goal
+            - text: My Goal
+          - link:
+            - /url: /roadmap
+            - text: Roadmap
+          - link:
+            - /url: /board
+            - text: Board
+          - link:
+            - /url: /settings
+            - text: Settings
+      - generic:
+        - generic:
+          - generic: QA
+          - generic:
+            - paragraph: qa-onboarding@example.com
+            - generic: User
+    - generic:
+      - banner:
+        - button [expanded]:
+          - generic: "1"
+        - generic:
+          - button
+          - button:
+            - generic: QA
+      - main:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - heading [level=1]: Your dashboard
+                - paragraph: Here's where you stand today.
+            - generic:
+              - tablist:
+                - tab [selected]: Overview
+                - tab: My Learning
+                - tab: Accountability
+              - tabpanel:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: Your dashboard
+                      - paragraph: Here's where you stand today.
+                    - generic:
+                      - generic:
+                        - heading [level=3]: Learn Django for my portfolio
+                      - generic:
+                        - generic:
+                          - term: status
+                          - definition: ACTIVE
+                        - generic:
+                          - term: target
+                          - definition: 30 days
+                        - generic:
+                          - term: level
+                          - definition: BEGINNER
+                        - generic:
+                          - term: Roadmap
+                          - definition:
+                            - generic: Approved
+                  - generic:
+                    - generic:
+                      - generic: Learning progress
+                      - generic:
+                        - progressbar
+                        - paragraph:
+                          - generic: 0%
+                          - text: complete
+                        - paragraph: 0 Done / 16 Total tasks
+                    - generic:
+                      - generic: Next task
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: Install Python & Django
+                            - generic: Normal
+                            - generic: Medium
+                          - paragraph:
+                            - generic: Sprint 1 - Foundations · Day 1
+                            - generic: 20 min
+                        - link:
+                          - /url: /board
+                          - text: Open task board
+                  - generic:
+                    - generic: Daily check-in
+                    - generic:
+                      - generic:
+                        - paragraph: Today's report is still pending.
+                        - link:
+                          - /url: "#daily-report"
+                          - text: Submit daily report
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic: Daily check-in
+                    - paragraph: Report what you did and what is next.
+                  - generic:
+                    - generic:
+                      - generic:
+                        - text: Report date
+                        - generic:
+                          - textbox: 2026-12-05
+                      - generic:
+                        - text: Yesterday's accomplishments
+                        - textbox:
+                          - /placeholder: What did you finish or make progress on?
+                      - generic:
+                        - text: Today's plan
+                        - textbox:
+                          - /placeholder: What will you work on next?
+                      - generic:
+                        - text: Blockers (optional)
+                        - textbox:
+                          - /placeholder: Anything slowing you down?
+                      - generic:
+                        - text: Proof link (optional)
+                        - textbox:
+                          - /placeholder: https://…
+                      - button: Submit check-in
+                - generic:
+                  - generic: Recent check-ins
+                  - generic:
+                    - paragraph: No check-ins yet. Submit your first one above.
+  - generic [ref=f1e81]:
+    - generic [ref=f1e82]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - button "Open Next.js Dev Tools" [ref=f1e85]
+  - alert
+  - menu "Notifications (1)" [active] [ref=f1e89]:
+    - generic [ref=f1e90]:
+      - generic [ref=f1e91]: Notifications
+      - button "Mark all read" [ref=f1e92]
+    - separator [ref=f1e96]
+    - generic [ref=f1e97]:
+      - 'menuitem "[TEST] Notification pipeline check now This is a test notification created by `manage.py send_test_notification`. If you can see it in the bell, the notification centre is working end to end." [ref=f1e98] [cursor=pointer]':
+        - generic [ref=f1e100]:
+          - generic [ref=f1e101]:
+            - generic [ref=f1e102]: "[TEST] Notification pipeline check"
+            - generic [ref=f1e103]: now
+          - generic [ref=f1e104]: "This is a test notification created by `manage.py send_test_notification`. If you can see it in the bell, the notification centre is working end to end."
+      - 'menuitem "[TEST] Notification pipeline check now This is a test notification created by `manage.py send_test_notification`. If you can see it in the bell, the notification centre is working end to end." [ref=f1e105] [cursor=pointer]':
+        - generic [ref=f1e107]:
+          - generic [ref=f1e108]:
+            - generic [ref=f1e109]: "[TEST] Notification pipeline check"
+            - generic [ref=f1e110]: now
+          - generic [ref=f1e111]: "This is a test notification created by `manage.py send_test_notification`. If you can see it in the bell, the notification centre is working end to end."
+      - menuitem "Time for your daily check-in 42 minutes ago A quick check-in keeps your streak alive and helps your pace partner support you. Two minutes is enough." [ref=f1e112] [cursor=pointer]:
+        - generic [ref=f1e114]:
+          - generic [ref=f1e115]:
+            - generic [ref=f1e116]: Time for your daily check-in
+            - generic [ref=f1e117]: 42 minutes ago
+          - generic [ref=f1e118]: A quick check-in keeps your streak alive and helps your pace partner support you. Two minutes is enough.

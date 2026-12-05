@@ -9,6 +9,10 @@ export interface ChatConversation {
   ended_at: string | null;
   user_last_read_at: string | null;
   pace_partner_last_read_at: string | null;
+  learner_email: string;
+  pace_partner_email: string;
+  learner_name: string;
+  pace_partner_name: string;
   title: string;
   message: string;
   link: string;
@@ -20,6 +24,8 @@ export interface ChatMessage {
   id: string;
   conversation: string;
   sender: string;
+  sender_email: string;
+  sender_name: string;
   body: string;
   created_at: string;
   read_at: string | null;
@@ -71,5 +77,6 @@ export async function markConversationRead(
 }
 
 export async function fetchUnreadCount(): Promise<number> {
-  return apiFetch<ChatUnreadCount>("/api/v1/chat/unread-count/");
+  const data = await apiFetch<ChatUnreadCount>("/api/v1/chat/unread-count/");
+  return data.count;
 }

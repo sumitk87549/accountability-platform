@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens — STEPWISE blue/orange theme.
+ * Blue primary, orange accent, light neutral backgrounds, dark mode support.
+ * All color usage in components must go through these tokens (AGENTS.md §10).
+ */
+
+:root {
+  --background: #F7F9FC;
+  --foreground: #172554;
+  --card: #FFFFFF;
+  --card-foreground: #172554;
+  --muted: #E5EAF2;
+  --muted-foreground: #64748B;
+  --border: #E5EAF2;
+  --input: #E5EAF2;
+  --primary: #2563EB;
+  --primary-foreground: #FFFFFF;
+  --accent: #DB6B27;
+  --accent-foreground: #FFFFFF;
+  --ring: #2563EB;
+  --destructive: #b91c1c;
+  --destructive-foreground: #fffbeb;
+  --success: #16a34a;
+  --warning: #DB6B27;
+  --radius: 0.75rem;
+  --shadow-sm: 0 1px 2px rgb(23 37 84 / 0.06);
+  --shadow-md: 0 4px 12px rgb(23 37 84 / 0.08);
+  --shadow-lg: 0 10px 28px rgb(23 37 84 / 0.12);
+  --shadow-xl: 0 18px 48px rgb(23 37 84 / 0.16);
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.dark {
+  --background: #101318;
+  --foreground: #F1F5F9;
+  --card: #191F2B;
+  --card-foreground: #F1F5F9;
+  --muted: #315A91;
+  --muted-foreground: #A8B2C2;
+  --border: #303949;
+  --input: #303949;
+  --primary: #315A91;
+  --primary-foreground: #FFFFFF;
+  --accent: #A84B55;
+  --accent-foreground: #FFFFFF;
+  --ring: #315A91;
+  --destructive: #A84B55;
+  --destructive-foreground: #FFFFFF;
+  --success: #4ade80;
+  --warning: #A84B55;
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.3);
+  --shadow-md: 0 4px 12px rgb(0 0 0 / 0.4);
+  --shadow-lg: 0 10px 28px rgb(0 0 0 / 0.45);
+  --shadow-xl: 0 18px 48px rgb(0 0 0 / 0.55);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 4px);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+  --shadow-xl: var(--shadow-xl);
+  --font-sans: var(--font-inter), var(--font-noto-devanagari),
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: var(--font-manrope), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/*
+ * Overlay/panel motion used by Sheet and DropdownMenu.
+ * Referenced via arbitrary animate-[...] utilities (no animation plugin).
+ */
+@keyframes ap-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes ap-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes ap-slide-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-1rem);
+  }
+}
+
+@keyframes ap-slide-out-left {
+  to {
+    opacity: 0;
+    transform: translateX(-1rem);
+  }
+}
+
+@keyframes ap-dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem) scale(0.98);
+  }
+}
+
+@keyframes ap-dialog-out {
+  to {
+    opacity: 0;
+    transform: translateY(0.5rem) scale(0.98);
+  }
+}

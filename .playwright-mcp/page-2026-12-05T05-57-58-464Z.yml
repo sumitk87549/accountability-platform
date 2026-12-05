@@ -1,0 +1,47 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - link [ref=e5] [cursor=pointer]:
+        - /url: /dashboard
+        - img "STEPWISE" [ref=e6]
+        - text: STEPWISE
+      - navigation "Main" [ref=e8]:
+        - link "Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /dashboard
+        - link "My Goal" [ref=e15] [cursor=pointer]:
+          - /url: /goal
+        - link "Roadmap" [ref=e20] [cursor=pointer]:
+          - /url: /roadmap
+        - link "Board" [ref=e25] [cursor=pointer]:
+          - /url: /board
+        - link "Settings" [ref=e29] [cursor=pointer]:
+          - /url: /settings
+      - generic [ref=e34]:
+        - generic [ref=e35]: QA
+        - generic [ref=e36]:
+          - paragraph [ref=e37]: qa-onboarding@example.com
+          - generic [ref=e38]: User
+    - generic [ref=e39]:
+      - banner [ref=e40]:
+        - button "Notifications" [ref=e41]
+        - generic [ref=e42]:
+          - button "Toggle theme" [ref=e43]
+          - button "qa-onboarding@example.com" [ref=e44]:
+            - generic [ref=e45]: QA
+      - main [ref=e46]:
+        - generic [ref=e48]:
+          - generic [ref=e50]:
+            - heading "Your dashboard" [level=1] [ref=e51]
+            - paragraph [ref=e52]: Here's where you stand today.
+          - generic [ref=e53]:
+            - tablist [ref=e54]:
+              - tab "Overview" [selected] [ref=e55]
+              - tab "My Learning" [ref=e56]
+              - tab "Accountability" [ref=e57]
+            - tabpanel [ref=e58]:
+              - generic "Loading…" [ref=e59]
+          - generic "Loading…" [ref=e70]
+  - generic [ref=e81]:
+    - generic [ref=e82]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - button "Open Next.js Dev Tools" [ref=e85]
+  - alert [ref=e89]

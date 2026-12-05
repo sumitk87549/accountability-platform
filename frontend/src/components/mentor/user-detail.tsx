@@ -17,6 +17,7 @@ import { useRouter } from "next/navigation";
 import { t } from "@/lib/i18n/messages/en";
 
 export function MentorUserDetail({ userId }: { userId: string }) {
+  const router = useRouter();
   const detail = useAssignedUser(userId);
 
   if (detail.isLoading) {
